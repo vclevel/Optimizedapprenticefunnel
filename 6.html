@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Treehouse Trade School – Intern & Apprentice (Pro Conversion Variant)</title>
+  <meta name="description" content="Hands‑on Intern & Apprentice opportunities in off‑grid, DIY, permaculture, and homestead trades. Apply, learn, and build with Treehouse Trade School." />
+  <style>
+    :root{ --bg:#f7f8f6; --surface:#ffffff; --ink:#161a17; --muted:#5b6a62; --line:#dbe4dd; --accent:#77c06e; --accent-ink:#0b2a08; }
+    @media (prefers-color-scheme: dark){:root{--bg:#0e1411;--surface:#141a16;--ink:#ecf1ed;--muted:#a3b4aa;--line:#26362d}}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;line-height:1.55}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{width:min(1100px,92%);margin:0 auto}
+
+    /* Topbar */
+    .topbar{position:sticky;top:0;z-index:90;background:#ffffffd9;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+    .topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
+    .brand{font-weight:800}
+    .cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:12px;border:1px solid var(--accent);background:var(--accent);color:#fff;font-weight:800;box-shadow:0 6px 16px rgba(119,192,110,.25)}
+    .cta.secondary{background:transparent;color:var(--accent)}
+
+    /* Layout */
+    .hero{padding:26px 0 10px}
+    h1{font-size:clamp(2.2rem,1.8rem + 1.8vw,3.2rem);margin:.2em 0 .1em}
+    .sub{color:var(--muted);margin:0 0 12px}
+    .row{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+    @media (max-width:980px){.row{grid-template-columns:1fr}}
+    .media{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9}
+    .media iframe,.embed iframe{width:100%;height:100%;border:0}
+
+    section.section{padding:28px 0}
+    .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+    .pad{padding:clamp(16px,3vw,28px)}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+    .chip{border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted);background:var(--surface)}
+
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    @media (max-width:900px){.two{grid-template-columns:1fr}}
+
+    .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+    @media (max-width:1100px){.steps{grid-template-columns:1fr 1fr}}
+    @media (max-width:600px){.steps{grid-template-columns:1fr}}
+    .step{background:#f4f7f4;border:1px dashed var(--line);border-radius:12px;padding:14px}
+
+    .embed{position:relative;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#000;margin:4px 0 10px}
+
+    /* Team grid format like /meet-the-team */
+    #team .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    @media (max-width:1000px){#team .grid{grid-template-columns:repeat(3,1fr)}}
+    @media (max-width:700px){#team .grid{grid-template-columns:repeat(2,1fr)}}
+    #team .person{ text-align:center }
+    #team .person .ph{border:1px solid var(--line);border-radius:12px;aspect-ratio:1/1;margin-bottom:10px;background:#e8eee9}
+    #team h2{text-align:center;text-transform:uppercase;letter-spacing:.08em}
+
+    /* Social icon row */
+    .social{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+    .icon{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+
+    /* Mobile sticky bar */
+    .mobile-sticky{position:sticky;bottom:0;z-index:95;display:none;background:#fffffff2;border-top:1px solid var(--line);padding:10px}
+    .mobile-sticky .wrap{display:flex;gap:8px}
+    @media (max-width:780px){.mobile-sticky{display:block}}
+
+    /* Inline reveal containers for on-page video */
+    .reveal{display:none;margin-top:10px}
+    .reveal.open{display:block}
+  </style>
+</head>
+<body>
+  <!-- Sticky Topbar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">Treehouse Trade School</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="cta secondary" href="https://treehousetradeschoolonboarding.com/membership">Memberships</a>
+        <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSenCJk1-iEMn68_ivAos0I6XYKQ6dGW6Tlv5u4-LpId0xLtxg/viewform?usp=send_form">Apply Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="container hero">
+    <div class="row">
+      <div>
+        <h1>Intern & Apprentice the Treehouse Way</h1>
+        <p class="sub">Hands‑on education in homesteading, sustainability, and trades — build your future in harmony with nature.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 12px">
+          <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSenCJk1-iEMn68_ivAos0I6XYKQ6dGW6Tlv5u4-LpId0xLtxg/viewform?usp=send_form">Start My Application</a>
+          <a class="cta secondary" href="sms:+18647107584">Text Scott: 864‑710‑7584</a>
+        </div>
+        <div class="chips" aria-label="Core values">
+          <span class="chip">Regeneration</span>
+          <span class="chip">Ethical Income</span>
+          <span class="chip">Lifelong Learning</span>
+          <span class="chip">Integrity</span>
+        </div>
+      </div>
+      <div class="media" aria-label="Hero video">
+        <iframe id="hero-yt" loading="lazy" src="https://www.youtube.com/embed/O7ekbZjzjPc" title="Why Treehouse Trade School" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Program choice -->
+    <section class="container section">
+      <h2>Choose Your Path</h2>
+      <div class="two">
+        <article class="card pad">
+          <h3>Internship (2–4 months)</h3>
+          <ul>
+            <li>Diverse skill exposure with lighter responsibility.</li>
+            <li>Ideal if you’re exploring long‑term fit.</li>
+            <li>Successful interns may be invited to join the team.</li>
+          </ul>
+        </article>
+        <article class="card pad">
+          <h3>Apprenticeship (6–12 months)</h3>
+          <ul>
+            <li>Deep, focused mastery with higher responsibility.</li>
+            <li>For dedicated builders aiming at long‑term work or ventures.</li>
+            <li>Same application — choose your track in the form.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Application steps -->
+    <section class="container section" id="apply">
+      <h2>Application Process</h2>
+      <div class="steps">
+        <div class="step">
+          <strong>1) Personality Profiles</strong>
+          <ul>
+            <li><a href="https://www.16personalities.com/" target="_blank" rel="noopener">16 Personalities</a></li>
+            <li><a href="https://5lovelanguages.com/" target="_blank" rel="noopener">Love Languages</a></li>
+            <li><a href="https://personalitypath.com" target="_blank" rel="noopener">Enneagram</a></li>
+          </ul>
+        </div>
+        <div class="step">
+          <strong>2) References</strong>
+          <p>Prepare 3 contacts (teachers/mentors acceptable).</p>
+        </div>
+        <div class="step">
+          <strong>3) Intro Video</strong>
+          <p>Record a brief introduction and upload a shareable link.</p>
+        </div>
+        <div class="step">
+          <strong>4) Application Form</strong>
+          <p><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSenCJk1-iEMn68_ivAos0I6XYKQ6dGW6Tlv5u4-LpId0xLtxg/viewform?usp=send_form">Complete Application</a></p>
+        </div>
+        <div class="step">
+          <strong>5) Schedule a Call</strong>
+          <p><a class="cta secondary" href="sms:+18647107584">Text Scott: 864‑710‑7584</a></p>
+        </div>
+      </div>
+      <p class="sub" style="margin-top:10px">Applications missing steps will not be reviewed.</p>
+    </section>
+
+    <!-- Mission / Vision / Values (three columns) -->
+    <section class="container section">
+      <div class="row" style="grid-template-columns:1fr 1fr 1fr">
+        <article class="card pad">
+          <h2>Mission</h2>
+          <p>Build resilience in harmony with all of creation.</p>
+        </article>
+        <article class="card pad">
+          <h2>Vision</h2>
+          <p>At Treehouse Trade School, our vision is to create a magic formula to help people master all trades necessary to develop a resilient homestead and to be the world's leading resource for homestead development & education.</p>
+        </article>
+        <article class="card pad">
+          <h2>Values</h2>
+          <ul>
+            <li>Regeneration of communities & our planet</li>
+            <li>Ethical income production</li>
+            <li>Lifelong learning</li>
+            <li>Integrity in everything we do</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Watch & Learn -->
+    <section class="container section" id="watch-learn">
+      <h2>Watch & Learn</h2>
+
+      <!-- Keep this inline: Interns & Apprentices -->
+      <article class="card pad">
+        <h3>Interns & Apprentices</h3>
+        <div class="embed"><iframe loading="lazy" src="https://www.youtube.com/embed/erxaqOp-X0Y" title="Interns & Apprentices" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+        <ul>
+          <li>Interns explore general experience; apprentices commit to mastering a trade alongside instructors</li>
+          <li>Both may earn pay depending on knowledge, attitude, and work ethic</li>
+          <li>Membership required to learn prerequisites before hands-on training</li>
+          <li>Application process screens for commitment, attention to detail, and alignment with mission and values</li>
+        </ul>
+        <p><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSenCJk1-iEMn68_ivAos0I6XYKQ6dGW6Tlv5u4-LpId0xLtxg/viewform?usp=send_form">Apply Now</a></p>
+      </article>
+
+      <!-- Recap cards with inline Watch Now reveals (no modals) -->
+      <article class="card pad">
+        <h3>Introduction to Treehouse Trade School</h3>
+        <ul>
+          <li>We are a resilient community development and education organization.</li>
+        </ul>
+        <button class="icon watch-toggle" data-yt="1pnDNIoCxaE" aria-label="Watch Introduction" aria-expanded="false"><span>▶</span> Watch Now</button>
+        <div class="reveal"><div class="embed" data-yt="1pnDNIoCxaE"></div></div>
+      </article>
+
+      <article class="card pad">
+        <h3>Culture</h3>
+        <ul>
+          <li>Inspire each other to thrive in harmony with God’s creation</li>
+          <li>Trades are any skill or mastery needed to develop resilient community</li>
+          <li>Resilience is the ability to bounce back after disaster or suffering</li>
+          <li>The ability to sustain oneself while elevating our health and wellness</li>
+          <li>A community of people working together where everyone has a specialization</li>
+        </ul>
+        <button class="icon watch-toggle" data-yt="6iC3RSTshfs" aria-label="Watch Culture" aria-expanded="false"><span>▶</span> Watch Now</button>
+        <div class="reveal"><div class="embed" data-yt="6iC3RSTshfs"></div></div>
+      </article>
+
+      <article class="card pad">
+        <h3>What We Do</h3>
+        <ul>
+          <li>Treehouse Trade School has three parts: online training, mobile training units, and a future brick-and-mortar campus</li>
+          <li>Online members get access to training videos, weekly calls, guest speakers, and monthly hands-on workshops</li>
+          <li>Mobile training units bring learning tools and demonstrations to festivals and communities, promoting hands-on experience</li>
+          <li>The brick-and-mortar goal is a village-style campus in upstate South Carolina where homes, businesses, and education coexist sustainably</li>
+        </ul>
+        <button class="icon watch-toggle" data-yt="NaxsIohDNm8" aria-label="Watch What We Do" aria-expanded="false"><span>▶</span> Watch Now</button>
+        <div class="reveal"><div class="embed" data-yt="NaxsIohDNm8"></div></div>
+      </article>
+
+      <article class="card pad">
+        <h3>What Is a Tree Scout?</h3>
+        <ul>
+          <li>Modern tech has replaced essential survival skills</li>
+          <li>Treehouse Trade School teaches trades step by step</li>
+          <li>Goal: restore resilience, self-reliance, and fulfillment</li>
+          <li>Use technology wisely but not depend on it; build permaculture-based abundance</li>
+          <li>All members are considered Tree Scouts, represented by a person-shaped tree symbol</li>
+          <li>Certification process follows three steps: learn skills online, earn experience and income through hands-on work, and return by teaching others</li>
+          <li>Instructors verify skills through observation or submitted training videos</li>
+          <li>Badges correspond to skill sets that determine market value and earning potential</li>
+          <li>The system offers a clear path for increasing income by gaining new, practical skills</li>
+        </ul>
+        <button class="icon watch-toggle" data-yt="Wiks1ww7z7M" aria-label="Watch Tree Scout" aria-expanded="false"><span>▶</span> Watch Now</button>
+        <div class="reveal"><div class="embed" data-yt="Wiks1ww7z7M"></div></div>
+      </article>
+
+      <article class="card pad">
+        <h3>The Magic Formula</h3>
+        <ul>
+          <li>Goal: create a “Magic Formula” curriculum to master all trades for resilient communities</li>
+          <li>A to Z All things necessary for each task.</li>
+          <li>Platform will include lessons on what can go wrong and how to fix it</li>
+          <li>Seeks skilled tradespeople and creative thinkers to contribute</li>
+          <li>Emphasizes lifelong learning and open-minded collaboration across trades</li>
+        </ul>
+        <button class="icon watch-toggle" data-yt="lORAcVXO374" aria-label="Watch Magic Formula" aria-expanded="false"><span>▶</span> Watch Now</button>
+        <div class="reveal"><div class="embed" data-yt="lORAcVXO374"></div></div>
+      </article>
+
+      <article class="card pad">
+        <h3>What Is Permaculture?</h3>
+        <ul>
+          <li>Permaculture is a nature-mimicry design science that models systems after natural harmony and efficiency</li>
+          <li>Originally meant “permanent agriculture,” now expanded to mean “permanent culture” applied to all areas of life</li>
+          <li>Encourages self-sufficiency by reducing dependence on money and fossil fuels while improving health and resilience</li>
+          <li>Strengthens personal and community stability, even if it reduces consumer spending in the larger economy</li>
+        </ul>
+        <button class="icon watch-toggle" data-yt="J2oZ8uZS3Cw" aria-label="Watch Permaculture" aria-expanded="false"><span>▶</span> Watch Now</button>
+        <div class="reveal"><div class="embed" data-yt="J2oZ8uZS3Cw"></div></div>
+      </article>
+
+      <article class="card pad">
+        <h3>Affiliate Links</h3>
+        <ul>
+          <li>Anyone can sign up on the website to get an affiliate link and earn income</li>
+          <li>Affiliates earn 5% of membership fees from signups through their link</li>
+          <li>Instructors receive a higher rate of about 10–12%</li>
+          <li>Goal is to promote sustainability by sharing and supporting Treehouse Trade School content</li>
+        </ul>
+        <button class="icon watch-toggle" data-yt="sMALMN06y4U" aria-label="Watch Affiliate Overview" aria-expanded="false"><span>▶</span> Watch Now</button>
+        <div class="reveal"><div class="embed" data-yt="sMALMN06y4U"></div></div>
+      </article>
+    </section>
+
+    <!-- Team (like meet-the-team page) -->
+    <section class="container section" id="team">
+      <h2>OUR TEAM</h2>
+      <p class="sub" style="text-align:center; margin-top:-6px">As an educational organization, we have a steady influx of interns and experiential learners. Below are the core members of our team.</p>
+      <div class="grid">
+        <article class="card pad person"><div class="ph"></div><h3>Scott Bunn</h3><p class="sub">Founder & CEO</p></article>
+        <article class="card pad person"><div class="ph"></div><h3>Tradd Cotter</h3><p class="sub">Mycologist</p></article>
+        <article class="card pad person"><div class="ph"></div><h3>Virginia Cleveland</h3><p class="sub">Integrator</p></article>
+        <article class="card pad person"><div class="ph"></div><h3>Mara Lawrence</h3><p class="sub">Apprentice</p></article>
+        <article class="card pad person"><div class="ph"></div><h3>Jay Whitener</h3><p class="sub">Apprentice</p></article>
+        <article class="card pad person"><div class="ph"></div><h3>Oluwasegun Tolani</h3><p class="sub">IT Solutions</p></article>
+        <article class="card pad person"><div class="ph"></div><h3>Tamara Bosworth</h3><p class="sub">Social Media & Marketing</p></article>
+      </div>
+    </section>
+
+    <!-- Social icons (no video) -->
+    <section class="container section" id="social">
+      <h2>Connect With Us</h2>
+      <div class="card pad social">
+        <a class="icon" href="https://www.tiktok.com/@treehousetradeschool" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+        <a class="icon" href="https://www.youtube.com/@treehousetradeschool" target="_blank" rel="noopener" aria-label="YouTube">YouTube</a>
+        <a class="icon" href="https://www.instagram.com/treehousetradeschool/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a class="icon" href="https://www.facebook.com/treehousetradeschool" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="card pad" style="text-align:center">
+          <h2>Ready to Begin?</h2>
+          <p class="sub">Apply now or text Scott to learn more. We review complete applications only.</p>
+          <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
+            <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSenCJk1-iEMn68_ivAos0I6XYKQ6dGW6Tlv5u4-LpId0xLtxg/viewform?usp=send_form">Apply Now</a>
+            <a class="cta secondary" href="sms:+18647107584">Text Scott</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile sticky CTA -->
+  <div class="mobile-sticky">
+    <div class="container wrap">
+      <a class="cta" style="flex:1" href="https://docs.google.com/forms/d/e/1FAIpQLSenCJk1-iEMn68_ivAos0I6XYKQ6dGW6Tlv5u4-LpId0xLtxg/viewform?usp=send_form">Apply</a>
+      <a class="cta secondary" style="flex:1" href="sms:+18647107584">Text Scott</a>
+    </div>
+  </div>
+
+  <script>
+    // ===== dataLayer helper =====
+    window.dataLayer = window.dataLayer || [];
+    function track(event, params){ try{ window.dataLayer.push(Object.assign({event}, params||{})); } catch(e){} }
+
+    // ===== Inline "Watch Now" reveals (strictly inline; no pop-ups) =====
+    (function(){
+      function closeAll(){
+        document.querySelectorAll('.reveal.open').forEach(function(r){ r.classList.remove('open'); var em=r.querySelector('.embed'); if(em) em.innerHTML=''; });
+        document.querySelectorAll('.watch-toggle[aria-expanded="true"]').forEach(function(b){ b.setAttribute('aria-expanded','false'); });
+      }
+      document.addEventListener('click', function(e){
+        var btn = e.target.closest('.watch-toggle');
+        if(!btn) return;
+        var wrap = btn.nextElementSibling; if(!wrap || !wrap.classList.contains('reveal')) return;
+        var em = wrap.querySelector('.embed'); var vid = (em && em.dataset.yt) || btn.getAttribute('data-yt');
+        var title = (btn.closest('article')?.querySelector('h3')?.textContent||'Video').trim();
+        if(wrap.classList.contains('open')){ wrap.classList.remove('open'); if(em) em.innerHTML=''; btn.setAttribute('aria-expanded','false'); track('video_reveal_close',{video_id:vid, video_title:title}); }
+        else { closeAll(); if(em){ em.innerHTML='<iframe loading="lazy" src="https://www.youtube.com/embed/'+vid+'" title="'+title+'" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>'; } wrap.classList.add('open'); btn.setAttribute('aria-expanded','true'); track('video_reveal_open',{video_id:vid, video_title:title}); }
+      });
+    })();
+
+    // ===== CTA & SMS tracking =====
+    (function(){ document.addEventListener('click', function(e){ var cta=e.target.closest('a.cta'); if(cta){ track('cta_click',{label:(cta.textContent||'cta').trim(), href:cta.getAttribute('href')}); } var sms=e.target.closest('a[href^="sms:"]'); if(sms){ track('sms_click',{href:sms.getAttribute('href')}); } }); })();
+
+    // ===== Scroll depth =====
+    (function(){ var marks=[25,50,75,100], fired=new Set(); function onScroll(){ var h=Math.max(document.body.scrollHeight,document.documentElement.scrollHeight); var y=window.scrollY+window.innerHeight; var pct=Math.round((y/h)*100); marks.forEach(function(m){ if(pct>=m && !fired.has(m)){ fired.add(m); track('scroll_depth',{percent:m}); } }); if(fired.size===marks.length) window.removeEventListener('scroll', onScroll); } window.addEventListener('scroll', onScroll, {passive:true}); onScroll(); })();
+
+    // ===== Hero video play detection (YouTube Iframe API) =====
+    ;(function(){ var heroEl=document.getElementById('hero-yt'); if(!heroEl) return; var tag=document.createElement('script'); tag.src='https://www.youtube.com/iframe_api'; document.head.appendChild(tag); var played=false; window.onYouTubeIframeAPIReady=function(){ new YT.Player('hero-yt',{ events:{ onStateChange:function(e){ if(!played && e.data===YT.PlayerState.PLAYING){ played=true; track('hero_video_play',{video_id:'O7ekbZjzjPc', video_title:'Why Treehouse Trade School'}); } } } }); }; })();
+  </script>
+</body>
+</html>
